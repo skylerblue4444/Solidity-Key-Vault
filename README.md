@@ -1,0 +1,1 @@
+# Solidity-Key-Vault\n\n## Overview\nEnterprise-grade key vault implementation in Solidity.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Solidity-Key-Vault.git\ncd Solidity-Key-Vault\n# Build instructions depend on the language\n```\n
